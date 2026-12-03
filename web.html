@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hybrid payment demo</title>
+<style>
+:root{color-scheme:dark;font:100%/1.55 system-ui,sans-serif;color:#eef6f1;background:#0d1915}
+*{box-sizing:border-box}body{margin:0}main{max-width:45rem;padding:clamp(2rem,7vw,5rem) 1.25rem;margin:auto}
+header{border-top:3px solid #96ebba;padding:1.75rem 0}h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.04;letter-spacing:-.05em;margin:0}
+p,dt{color:#bbcec3}p{max-width:36rem}button{font:inherit;font-weight:650;border:0;border-radius:.5rem;background:#a5efc2;color:#123022;padding:.8rem 1.3rem;cursor:pointer}
+button:hover{background:#c9fadb}button:focus-visible{outline:3px solid white;outline-offset:4px}
+.receipt{border:1px solid #365044;background:#15261e;border-radius:.75rem;padding:clamp(1rem,4vw,2rem);margin-top:2rem}
+h2{font-size:1.5rem;color:#a5efc2;margin:0}h3{font-size:.92rem;margin:1.5rem 0 .4rem}dl{margin:1rem 0 0}
+dl div{display:flex;justify-content:space-between;border-bottom:1px solid #335044;padding:.45rem 0}dd{font-variant-numeric:tabular-nums}ul{margin:0;padding-left:1.3rem}
+code{overflow-wrap:anywhere;font-size:.88rem;color:#c1dccb}
+</style></head>
+<body><main><header><h1>Hybrid payment demo</h1>
+<p>Send 700 test units using Schnorr and ML-DSA-44. Each run starts with a fresh balance of 1,000 test units.</p>
+<form action="/demo" method="post"><button type="submit">Run test payment</button></form></header><!--RESULT-->
+</main></body></html>

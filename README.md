@@ -31,3 +31,17 @@ All balances exist in memory and disappear at exit. This is a signing and valida
 - FIPS 204 ML-DSA: https://csrc.nist.gov/pubs/fips/204/final
 - Node.js crypto: https://nodejs.org/docs/latest-v24.x/api/crypto.html
 - The unmodified TypeScript source for @noble/secp256k1 3.2.0 is bundled as `vendor/noble-secp256k1.ts` under the MIT license. The upstream Git blob is `84f5792773b045792c3605551a92c502438064c9`. See `vendor/LICENSE-noble.txt` and https://github.com/paulmillr/noble-secp256k1/tree/3.2.0.
+
+## Web demo on port 3003
+
+Run `node server.mjs` to serve the demo on all IPv4 interfaces. Open
+`http://SERVER_IP:3003/` and select **Run test payment**. The response includes
+a newly verified transaction ID and the amount received, change and fee.
+Each request uses fresh test wallets and a disposable ledger. Use
+`GET /healthz` for liveness. The form uses `POST /demo` with an empty body.
+
+On a systemd-based Linux VPS, run the repository's `scripts/install-linux.sh --web`
+as root to install the `ml-dsa-44-web.service` boot service on TCP port 3003.
+The installer also allows 3003/tcp if UFW is active. The VPS provider controls
+any additional external firewall. Check the service with
+`systemctl status ml-dsa-44-web --no-pager`.
